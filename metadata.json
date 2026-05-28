@@ -1,0 +1,8 @@
+{
+  "name": "XASAN CARAB SHOP",
+  "description": "Dukaan online ah oo casri ah oo loogu talagalay XASAN CARAB SHOP, leh nidaam USSD lacag-bixineed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
